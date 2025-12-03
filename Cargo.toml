@@ -12,8 +12,9 @@ tower = "0.5"
 tower-http = { version = "0.5", features=["cors"] }
 
 # DB
-sqlx = { version = "0.7", features = ["sqlite", "runtime-tokio-rustls", "macros"] }
+sqlx = { version = "0.7", features = ["sqlite", "runtime-tokio-rustls", "macros", "chrono"] }
 
 # 에러 핸들링 가능
 thiserror = "1"
 hyper = "1.8.1"
+chrono = { version = "0.4.42", features = ["serde"] }
